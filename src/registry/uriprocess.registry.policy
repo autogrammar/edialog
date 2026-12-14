@@ -1,0 +1,31 @@
+DOCUMENT EDIAOLOG_URIPROCESS_FUNCTIONS
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 registry rules for autogrammar/edialog uriprocess catalog"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE PUBLIC_URIS
+  KIND = "uri-function"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "public_uris"
+  ROOTS = ["uriprocess.json"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION EDIAOLOG_URIS_V1
+  SCHEMA = "wellmanifest.mcp/registry/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "src/registry/generated/edialog-uris.projection.json"
+  ALSO_EMIT = ["toon@1"]
+  SORT_BY = ["uri"]
+END
+
+RULE REG-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+
+RULE REG-URI-001 TYPE REQUIRED
+WHEN ENTRY.SCHEME = "proc" AND ENTRY.URI != ""
+DO INCLUDE TARGET = EDIAOLOG_URIS_V1
