@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:2dd2967da7968a6e675e1b751ee5bedcb6b6ccc7c5fcb73a9bb488a423f31126",
+  "entryCount": 12,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:ea7184855c1e561d7148fbe52642d22aa0ed8644a6429e361356a35726f075b8",
+      "format": "toon@1",
+      "path": "src/registry/generated/edialog-uris.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "EDIAOLOG_URIS_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:a3bc882b665147ca231b146c0529d5019ac152706954d058344c3f090a040b2d",
+  "source": "src/registry/uriprocess.registry.policy",
+  "specSha256": "sha256:4b2348bfed4ca0d087bc8a14ff73a79a2ecf15747b66e886203ed326996f6c5b",
+  "target": "src/registry/generated/edialog-uris.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.mcp/registry/v1"
+}

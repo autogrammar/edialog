@@ -1,0 +1,14 @@
+# wellmanifest.registry/toon@1 projection=EDIAOLOG_URIS_V1 schema=wellmanifest.mcp/registry/v1
+entries[12]{id,uri,source_kind,effects}:
+  proc://edialog/affect/score/v1,proc://edialog/affect/score/v1,uri-function,read
+  proc://edialog/candidates/generate/v1,proc://edialog/candidates/generate/v1,uri-function,read
+  proc://edialog/context/filter/v1,proc://edialog/context/filter/v1,uri-function,read
+  proc://edialog/dsl/compile/v1,proc://edialog/dsl/compile/v1,uri-function,read
+  proc://edialog/dsl/replay/v1,proc://edialog/dsl/replay/v1,uri-function,read
+  proc://edialog/nl/parse/v1,proc://edialog/nl/parse/v1,uri-function,read
+  proc://edialog/pipeline/run/v1,proc://edialog/pipeline/run/v1,uri-function,read
+  proc://edialog/report/emit/v1,proc://edialog/report/emit/v1,uri-function,read
+  proc://edialog/run/instruction/v1,proc://edialog/run/instruction/v1,uri-function,read
+  proc://edialog/scene/analyze/v1,proc://edialog/scene/analyze/v1,uri-function,read
+  proc://edialog/system/ping/v1,proc://edialog/system/ping/v1,uri-function,read
+  proc://edialog/turn/analyze_and_respond/v1,proc://edialog/turn/analyze_and_respond/v1,uri-function,read

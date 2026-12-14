@@ -1,0 +1,158 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/affect/score/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/affect/score/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/candidates/generate/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/candidates/generate/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/context/filter/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/context/filter/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/dsl/compile/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/dsl/compile/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/dsl/replay/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/dsl/replay/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/nl/parse/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/nl/parse/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/pipeline/run/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/pipeline/run/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/report/emit/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/report/emit/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/run/instruction/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/run/instruction/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/scene/analyze/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/scene/analyze/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/system/ping/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/system/ping/v1"
+    },
+    {
+      "content_sha256": "sha256:714afe56af53736a4d3ed7bb640191851322701969b68bac292bbe60a849e791",
+      "effects": [
+        "read"
+      ],
+      "id": "proc://edialog/turn/analyze_and_respond/v1",
+      "scheme": "proc",
+      "source_id": "PUBLIC_URIS",
+      "source_kind": "uri-function",
+      "source_path": "uriprocess.json",
+      "uri": "proc://edialog/turn/analyze_and_respond/v1"
+    }
+  ],
+  "entry_count": 12,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "EDIAOLOG_URIS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "src/registry/uriprocess.registry.policy",
+  "spec_sha256": "sha256:4b2348bfed4ca0d087bc8a14ff73a79a2ecf15747b66e886203ed326996f6c5b",
+  "target_schema": "wellmanifest.mcp/registry/v1",
+  "ttl": null
+}
